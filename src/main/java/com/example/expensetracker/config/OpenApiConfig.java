@@ -28,7 +28,7 @@ public class OpenApiConfig {
     public GroupedOpenApi publicApi() {
         return GroupedOpenApi.builder()
                 .group("expense-tracker")
-                .packagesToScan("com.example.expensetracker.controller")
+                .packagesToScan("com.example.expensetracker")
                 .build();
     }
 }
